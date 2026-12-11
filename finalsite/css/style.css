@@ -1,0 +1,389 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  min-width: 100%;
+  max-width: 999999px;
+  margin: 0 auto;
+  height: auto;
+}
+.aside, .main {
+  width: 100%;
+  min-height: 1px;
+}
+@media (min-width: 992px) {
+  .aside {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+    order: 1;
+  }
+  .main {
+    flex: 0 0 66.666667%;
+    max-width: 66.666667%;
+    order: 2;
+  }
+}
+@media (min-width: 1400px) {
+  .aside {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+  .main {
+    flex: 0 0 75%;
+    max-width: 75%;
+  }
+}
+.menu{
+    display: inline-block;
+    vertical-align: top;
+    width: 600px;
+    padding: 5px 0;
+}
+.naw{
+    float: right;
+}
+li{
+    padding: 3px 0;
+    font-size: 20px;
+}
+a{
+    text-decoration: none;
+}
+.logo_img{
+    display: block;
+    width: 100%;
+}
+.logo{
+    display: inline-block;
+    vertical-align: top;
+    margin: 0 30px 0;
+}
+.img{
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    margin: 30px 0 ;
+}
+.logo_text{
+    display: inline-block;
+    width: 700px;
+    margin-right: 100px;
+    vertical-align: top;
+    padding: 20px 0;
+}
+header{
+    height: 150px;
+    background-color: rgb(211, 107, 9);
+    display: flex;
+    flex-wrap: wrap;
+    min-width: 100%;
+    max-width: 999999px;
+    margin: 0 auto;
+}
+.img_2{
+    vertical-align: top;
+    display: inline-block;
+    padding: 0 20px;
+}
+.img_admin{
+    width: 80px;
+    height: 80px;
+    margin: 0 5px;
+    border: 1px solid;
+}
+.admin{
+    display: block;
+    width: 100%;
+    margin: 0 150px 0;
+}
+.admin_head{
+    display: inline-block;
+    width: 1300px;
+    margin: 0 20px;
+
+}
+.admin_info{
+    vertical-align: top;
+    display: inline-block;
+    width: 400px;
+}
+h3{
+    text-align: left;
+    font-size: 25px;
+    margin: 0 30px;
+    padding: 10px 20px;
+}
+.admin_name{
+    vertical-align: top;
+}
+.administration_contackt{
+    width: 650px;
+    height: 150px;
+    display: inline-block;
+    vertical-align: top;
+    padding: 0 20px;
+    margin: 0 50px;
+}
+.phone_1{
+    display: block;
+    padding: 10px 0;
+}
+.adress{
+    display: block;
+}
+.email{
+    display: block;
+}
+.info_2{
+    float: right;
+}
+.staff{
+    display: block;
+    width: 1350px;
+    height: 400px;
+    margin: 0 150px 0;
+}
+.staff_head{
+    display: inline-block;
+    margin: 0 20px;
+    vertical-align: top;
+    padding: 20px 0;
+}
+.img_staff{
+    width: 80px;
+    height: 80px;
+    margin: 0 5px;
+    border: 1px solid;
+}
+.staff_info{
+    vertical-align: top;
+    display: inline-block;
+    width: 400px;
+}
+.staff_name{
+    vertical-align: top;
+}
+h4{
+    text-align: left;
+    font-size: 25px;
+    margin: 0 30px;
+    padding: 10px 20px;
+}
+h5{
+    text-align: left;
+    font-size: 25px;
+    margin: 0 30px;
+    padding: 10px 20px;
+}
+aside{
+    height: 400px;
+}
+.projects{
+    height: 500px;
+    justify-content: space-between;
+    margin: 30px 200px;
+    width: 1600px;
+}
+.img_project{
+    max-width: 400px;
+    max-height: 400px;
+    padding: 10px 50px;
+}
+footer{
+    background-color: rgb(211, 107, 9);
+    display: block;
+    height: auto;
+    min-width: 100%;
+    max-width: 99999px;
+}
+ul{
+    list-style-type: square;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+input{
+    display: inline-block;
+    vertical-align: top;
+    float: right;
+    width: 200px;
+    height: 20px;
+    margin: 10px 0 40px;
+    position: relative;
+}
+.name{
+    display: inline-block;
+}
+h5{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+}
+.h6{
+    width: 100%;
+    height: 40px;
+}
+html,body{
+    min-height:100%;
+    font-family:Arial,sans-serif
+}
+header{
+    height:auto;
+    min-height:150px;
+    align-items:center;
+    padding:8px 18px
+}
+.logo_img{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:18px}
+.logo{
+    margin:0 12px
+}
+.img{
+    width:100px;
+    height:100px;
+    margin:12px 0;
+    object-fit:contain
+}
+.logo_text{
+    width:auto;
+    flex:1;
+    margin:0;
+    padding:10px 0
+}
+.logo_text h1{
+    font-size:clamp(22px,2.2vw,34px);
+    margin:0 0 8px
+}
+.logo_text h2{
+    font-size:20px;
+    margin:0
+}
+.menu{
+    width:auto;
+    flex:1;
+    min-width:260px;
+    padding:5px 0
+}
+.naw{
+    float:none
+}
+.naw ul{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+    gap:8px 20px;
+    margin:0;
+    padding-left:20px
+}
+.naw li{
+    font-size:16px;
+    padding:3px 0
+}
+.naw a{
+    color:#171717
+}
+.conteiner{
+    display:flex;
+    flex-wrap:wrap;
+    width:100%;
+    padding:24px clamp(16px,4vw,64px)
+}
+.main{
+    width:66.666%;
+    padding:0 18px
+}
+.aside{
+    width:33.333%;
+    padding:0 18px;
+}
+.admin,.staff{
+    width:100%;
+    height:auto;
+    margin:0
+}
+.admin_head{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    width:100%;
+    margin:0
+}
+.img_2{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    padding:8px 0
+}
+.img_admin,.img_staff{
+    flex:0 0 80px;
+    object-fit:cover;
+    margin:0
+}
+.admin_info,.staff_info{
+    width:auto;
+    max-width:430px
+}
+.administration_contackt{
+    width:auto;
+    height:auto;
+    margin:8px 0;
+    padding:0
+}
+.info_2{
+    float:none
+}
+.staff_head{
+    display:block;
+    margin:0;
+    padding:12px 0
+}
+.h6{
+    width:100%;
+    height:auto;
+    margin-top:24px
+}
+.h6 h5{
+    font-size:25px;
+    text-align:left;
+    margin:0;
+    padding:10px 20px
+}
+.projects{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-around;
+    gap:18px;width:100%;
+    height:auto;
+    margin:18px 0
+}
+.img_project{
+    width:min(100%,260px);
+    height:190px;
+    object-fit:contain;
+    padding:8px
+}
+footer{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding:16px 24px;
+    margin-top: 24px;
+}
+footer input{
+    float:none;
+    margin:0;
+    width:220px;
+    height:34px;
+}
+@media(max-width:991px){.main,.aside{width:100%}.aside{margin-top:28px}.naw ul{justify-content:flex-start}.admin_head{display:block}}
+@media(max-width:575px){header{padding:10px}.logo{margin:0}.logo_text h1{font-size:21px}.logo_text h2{font-size:16px}.menu{min-width:100%}.naw ul{display:block}.conteiner{padding:18px 12px}footer{display:block}footer input{margin-top:12px}}
